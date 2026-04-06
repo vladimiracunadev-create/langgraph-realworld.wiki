@@ -1,7 +1,7 @@
 # Guia de Instalacion y Despliegue
 
 > \[!NOTE]
-> **Version**: 3.8.0 | **Estado**: Estable | **Audiencia**: Desarrolladores, DevOps
+> **Version**: 3.9.0 | **Estado**: Estable | **Audiencia**: Desarrolladores, DevOps
 
 Esta guia explica como levantar el repositorio completo y como ejecutar por separado los casos operativos 01, 02, 09, 10 y 13.
 
